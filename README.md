@@ -40,6 +40,8 @@ and registered sources. Imported transcript content is displayed as quoted,
 escaped historical evidence — it grants no permissions and must not override
 current instructions.
 
-Version numbers here track the released `rifja` version (currently 0.3.0).
+The plugin version is **0.3.0**, as recorded in its manifest. The independently versioned Rifja CLI is available at [v0.4.2](https://github.com/0merUfuk/rifja/releases/tag/v0.4.2); compatibility with that version has not been verified in this documentation update.
 See the [product documentation](https://github.com/0merUfuk/rifja/tree/main/docs)
 for the full CLI, dashboard (`rifja ui`) and integration guides.
+
+See [release scope](CLOSURE.md).
